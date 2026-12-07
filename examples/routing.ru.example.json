@@ -1,0 +1,50 @@
+{
+  "throneGroupName": "SDR Toolkit (RU Split)",
+  "throneRouteName": "SDR Toolkit — Valve L3 + RU Direct",
+  "directDns": "77.88.8.8",
+  "remoteDns": {
+    "type": "https",
+    "server": "1.1.1.1"
+  },
+  "directProcessNames": [
+    "deadlock.exe",
+    "cs2.exe",
+    "dota2.exe",
+    "steam.exe",
+    "steamwebhelper.exe"
+  ],
+  "directProcessPathRegex": [],
+  "directDomains": [],
+  "directDomainSuffixes": [
+    "ru",
+    "su",
+    "xn--p1ai"
+  ],
+  "excludeCidrs": [],
+  "ruleSets": [
+    {
+      "tag": "geosite-category-ru",
+      "type": "remote",
+      "format": "binary",
+      "url": "https://raw.githubusercontent.com/SagerNet/sing-geosite/rule-set/geosite-category-ru.srs",
+      "download_detour": "proxy-auto",
+      "update_interval": "7d",
+      "outbound": "direct",
+      "dnsDirect": true
+    },
+    {
+      "tag": "geoip-ru",
+      "type": "remote",
+      "format": "binary",
+      "url": "https://raw.githubusercontent.com/SagerNet/sing-geoip/rule-set/geoip-ru.srs",
+      "download_detour": "proxy-auto",
+      "update_interval": "7d",
+      "outbound": "direct",
+      "dnsDirect": false
+    }
+  ],
+  "nodeFilter": {
+    "includeRegex": [],
+    "excludeRegex": []
+  }
+}

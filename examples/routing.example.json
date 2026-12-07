@@ -1,0 +1,39 @@
+{
+  "throneGroupName": "SDR Toolkit",
+  "throneRouteName": "SDR Toolkit — Valve L3 Bypass",
+  "directDns": "1.1.1.1",
+  "remoteDns": {
+    "type": "https",
+    "server": "1.1.1.1"
+  },
+  "directProcessNames": [
+    "deadlock.exe",
+    "cs2.exe",
+    "dota2.exe",
+    "steam.exe",
+    "steamwebhelper.exe",
+    "tailscaled.exe",
+    "factorio.exe"
+  ],
+  "directProcessPathRegex": [
+    "(?i)\\\\Tailscale\\\\.*\\.exe$"
+  ],
+  "directDomains": [
+    "example.com"
+  ],
+  "directDomainSuffixes": [
+    "local"
+  ],
+  "excludeCidrs": [
+    "100.64.0.0/10"
+  ],
+  "ruleSets": [],
+  "nodeFilter": {
+    "includeRegex": [
+      "EU|DE|FI|NL|SE"
+    ],
+    "excludeRegex": [
+      "relay|bridge|expired"
+    ]
+  }
+}

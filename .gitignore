@@ -1,0 +1,29 @@
+# Local runtime outputs, configs & credentials (NEVER commit)
+generated/
+runtime/
+routing.config.json
+nodes.txt
+*.local.json
+*.db
+*.db-wal
+*.db-shm
+.env
+.env.*
+*.env
+*.key
+*.pem
+*secret*
+*token*
+*subscription*
+*.log
+*.bak*
+
+# Binaries, archives & geo databases
+*.exe
+*.dll
+*.zip
+*.dat
+*.srs
+build/
+dist/
+node_modules/

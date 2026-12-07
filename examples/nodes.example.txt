@@ -1,0 +1,6 @@
+# Copy this file to ./nodes.txt (gitignored) and replace with your own proxy URIs.
+# Plain text (one URI per line) and base64-encoded subscriptions are both supported.
+# Supported protocols: vless:// (TCP + Reality/TLS) and hysteria2:// / hy2://
+
+vless://00000000-0000-0000-0000-000000000000@203.0.113.10:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.example.com&fp=chrome&pbk=REPLACE_ME_PUBLIC_KEY&sid=REPLACE_ME&type=tcp&packetEncoding=xudp#EU-DE-Reality-01
+hysteria2://REPLACE_ME_PASSWORD@198.51.100.20:30443/?sni=hy.example.com&obfs=salamander&obfs-password=REPLACE_ME_OBFS&mport=30000-31000#EU-FI-Hysteria2-01
